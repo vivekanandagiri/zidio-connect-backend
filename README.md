@@ -1,4 +1,4 @@
-# ZIDIO Connect - Job Placement Platform
+# ZIDIO Connect - Job Placement Platform Backend Code 
 
 A comprehensive full-stack job placement platform connecting students, recruiters, and administrators. Built with React, TypeScript, and Spring Boot
 
